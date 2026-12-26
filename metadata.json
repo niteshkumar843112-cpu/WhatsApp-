@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp 0.2 Indian",
+  "description": "Real-time Indian messaging app with mobile OTP login, personal and group chats, voice and video calls, 24-hour status stories, media sharing, privacy controls, and chat backup.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
